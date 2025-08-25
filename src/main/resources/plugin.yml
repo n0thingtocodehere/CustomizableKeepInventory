@@ -1,0 +1,5 @@
+name: CustomizableKeepInventory
+version: '1.0'
+main: ntch.customizableKeepInventory.CustomizableKeepInventory
+api-version: '1.21'
+
